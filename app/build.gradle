@@ -1,0 +1,15 @@
+plugins {
+    id 'com.android.application'
+}
+android {
+    namespace 'com.mjh.premiumcalculator'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.mjh.premiumcalculator'
+        minSdk 23
+        targetSdk 35
+        versionCode 2
+        versionName '1.1'
+    }
+}
